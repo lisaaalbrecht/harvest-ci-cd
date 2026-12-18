@@ -8,5 +8,8 @@
   "scripts": {
     "test": "node --test",
     "build": "node build.js"
+  },
+  "dependencies":{
+    "currency.js": "^2.0.4"
   }
 }
