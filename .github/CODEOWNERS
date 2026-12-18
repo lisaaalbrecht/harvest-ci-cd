@@ -1,1 +1,4 @@
+# Owners of CI/CD files: any change here needs review from the owner
+/.github/   @lisaaalbrecht
+
 *.test.js @lisaaalbrecht
