@@ -17,7 +17,6 @@ jobs:
           TIDEWATER_VERSION: ${{ github.sha }}
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
         with:
-          name: site
           path: dist
   deploy:
     needs: checks
